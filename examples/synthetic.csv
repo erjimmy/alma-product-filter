@@ -1,0 +1,5 @@
+member_ous_uid,band_list,access_url
+demo-A,Band 6,https://example.invalid/demo_sci.cont.pbcor.fits
+demo-B,4,https://example.invalid/b_sci.cont.pbcor.fits
+demo-C,7,https://example.invalid/c_sci.cube.pbcor.fits
+demo-D,3.0,https://example.invalid/d_sci.cont.pbcor.fits.gz

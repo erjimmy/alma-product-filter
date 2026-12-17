@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.fits*
+*.ipynb
+*.csv
+!examples/synthetic.csv
+!examples/expected.csv
+.env*
+.DS_Store
+
+AGENTS.md
+*.vot
+*.zip
+*.env
+*.log
+/tmp????????/

@@ -1,0 +1,20 @@
+cff-version: "1.2.0"
+message: "If you use ALMA Product Filter in your research, please cite this software."
+type: software
+title: "ALMA Product Filter: An Offline Python Tool for Screening and Classifying ALMA FITS Product Candidates"
+authors:
+  - family-names: "Jara i Buil"
+    given-names: "Nil"
+    orcid: "https://orcid.org/0009-0002-6068-1816"
+version: "1.0.0"
+license: MIT
+abstract: >-
+  ALMA Product Filter screens CSV manifests using observing bands and
+  decoded filenames. Optional rules classify candidate products by filename
+  markers. The tool operates offline and does not inspect FITS headers or
+  validate detections.
+keywords:
+  - ALMA
+  - FITS
+  - astronomy
+  - Python
