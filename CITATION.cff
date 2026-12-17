@@ -7,6 +7,7 @@ authors:
     given-names: "Nil"
     orcid: "https://orcid.org/0009-0002-6068-1816"
 version: "1.0.0"
+doi: "10.5281/zenodo.25339772"
 license: MIT
 abstract: >-
   ALMA Product Filter screens CSV manifests using observing bands and

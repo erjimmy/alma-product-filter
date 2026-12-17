@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (unreleased)
+## 1.0.0
 
 - Screen CSV manifests by band overlap, FITS extension and filename substrings.
 - Preserve input order and repeated rows in the output.

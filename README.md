@@ -106,6 +106,12 @@ python3 -B alma_filter.py examples/synthetic.csv | diff - examples/expected.csv
 
 The filter never queries the archive, downloads products or inspects FITS headers. Substrings can generate false positives and false negatives. The band labels describe the supplied metadata and may cover multiple products. Verify each candidate against archive metadata and FITS headers before use. Selection establishes neither calibration quality nor sky coverage, sensitivity or a detection.
 
+## Citation
+
+Jara i Buil, N. *ALMA Product Filter: An Offline Python Tool for Screening and
+Classifying ALMA FITS Product Candidates* (Version 1.0.0) [Software]. Zenodo.
+[https://doi.org/10.5281/zenodo.25339772](https://doi.org/10.5281/zenodo.25339772)
+
 ## Provenance
 
 Adapted with AI assistance from the band parsing and product filtering logic in
