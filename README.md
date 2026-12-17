@@ -1,5 +1,11 @@
 # ALMA Product Filter
 
+[![DOI: 10.5281/zenodo.25339772](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25339772-blue)](https://doi.org/10.5281/zenodo.25339772)
+[![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](#quick-start)
+[![Latest release](https://img.shields.io/github/v/release/erjimmy/alma-product-filter?label=release)](https://github.com/erjimmy/alma-product-filter/releases/latest)
+[![Tests](https://github.com/erjimmy/alma-product-filter/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/erjimmy/alma-product-filter/actions/workflows/tests.yml)
+
 Screen an existing CSV manifest for candidate primary-beam-corrected continuum FITS products. The filter uses band labels and filenames. It runs offline with the Python 3.10+ standard library.
 
 ## Quick start
