@@ -3,8 +3,8 @@
 [![DOI: 10.5281/zenodo.25339772](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25339772-blue)](https://doi.org/10.5281/zenodo.25339772)
 [![MIT license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue)](#quick-start)
-[![Latest release](https://img.shields.io/github/v/release/erjimmy/alma-product-filter?label=release)](https://github.com/erjimmy/alma-product-filter/releases/latest)
-[![Tests](https://github.com/erjimmy/alma-product-filter/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/erjimmy/alma-product-filter/actions/workflows/tests.yml)
+[![Latest release](https://img.shields.io/github/v/release/nil-jara-buil/alma-product-filter?label=release)](https://github.com/nil-jara-buil/alma-product-filter/releases/latest)
+[![Tests](https://github.com/nil-jara-buil/alma-product-filter/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/nil-jara-buil/alma-product-filter/actions/workflows/tests.yml)
 
 Screen an existing CSV manifest for candidate primary-beam-corrected continuum FITS products. The filter uses band labels and filenames. It runs offline with the Python 3.10+ standard library.
 
@@ -117,6 +117,17 @@ The filter never queries the archive, downloads products or inspects FITS header
 Jara i Buil, N. *ALMA Product Filter: An Offline Python Tool for Screening and
 Classifying ALMA FITS Product Candidates* (Version 1.0.0) [Software]. Zenodo.
 [https://doi.org/10.5281/zenodo.25339772](https://doi.org/10.5281/zenodo.25339772)
+
+## Contributing
+
+Open an issue before starting work. Use synthetic examples and keep unpublished
+data, credentials and local paths out of issues, commits and pull requests.
+
+Work on a separate branch and open a pull request against `main`. Include a
+line such as `Closes #123` in the description, replacing 123 with the number
+of an open issue in this repository. GitHub closes the issue on merge.
+The issue check and both Python test jobs must pass. If you reopen an issue,
+edit the pull request description to rerun the check.
 
 ## Provenance
 
