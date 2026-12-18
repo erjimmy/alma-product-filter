@@ -1,0 +1,45 @@
+name: Issue policy
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, edited, reopened, synchronize, ready_for_review]
+
+permissions:
+  issues: read
+  pull-requests: read
+
+concurrency:
+  group: issue-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  issue:
+    name: Linked issue
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify an open issue in this repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          number=$(jq -r '.pull_request.number' "$GITHUB_EVENT_PATH")
+          gh api graphql -F owner="${GITHUB_REPOSITORY_OWNER}" \
+            -F repo="${GITHUB_REPOSITORY#*/}" -F number="$number" -f query='
+              query($owner: String!, $repo: String!, $number: Int!) {
+                repository(owner: $owner, name: $repo) {
+                  pullRequest(number: $number) {
+                    closingIssuesReferences(first: 100) {
+                      nodes { number state repository { nameWithOwner } }
+                    }
+                  }
+                }
+              }' |
+            jq -e --arg repo "$GITHUB_REPOSITORY" '
+              .data.repository.pullRequest.closingIssuesReferences.nodes
+              | any(.state == "OPEN" and .repository.nameWithOwner == $repo)
+            ' || {
+              echo "::error::Link an open issue in this repository using Closes #123 in the PR description."
+              exit 1
+            }
